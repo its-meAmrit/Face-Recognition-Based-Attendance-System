@@ -1,0 +1,16 @@
+# Secrets
+config.py
+
+# Generated attendance data (contains student info, don't publish)
+attendance_logs/
+parent_emails.xlsx
+
+# Student face images (personal data, don't publish)
+students_faces/
+
+# Python
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
